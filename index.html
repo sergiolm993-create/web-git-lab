@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Web — Git Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Mi Web — Git Lab</h1>
+    <p class="subtitle">Una web mínima para practicar Git desde terminal.</p>
+    <nav class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#features">Features</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="inicio" class="card">
+      <h2>Inicio</h2>
+      <p>Esta página la vais a ir mejorando con commits y ramas.</p>
+      <button id="cta">Haz clic</button>
+      <p id="msg" class="muted">—</p>
+    </section>
+
+    <section id="features" class="card">
+      <h2>Features</h2>
+      <ul>
+        <li>HTML + CSS + JS simple</li>
+        <li>Ramas y merges</li>
+        <li>Conflictos y resolución</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <form id="form">
+        <label>
+          Email
+          <input type="email" placeholder="tu@email.com" required />
+        </label>
+        <label>
+          Mensaje
+          <textarea placeholder="Hola..." required></textarea>
+        </label>
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="formStatus" class="muted"></p>
+    </section>
+  </main>
+
+  <footer class="container muted">
+    <p>© <span id="year"></span> Git Lab</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
